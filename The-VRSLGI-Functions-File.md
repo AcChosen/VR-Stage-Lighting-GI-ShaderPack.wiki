@@ -110,5 +110,15 @@ This function will perform all the calculations for the VRSL GI system, assuming
 Here's a list of the inputs and a description of each
 ```hlsl
 
-   float3 worldPos; // The world position of the vertex. You can get it from mul(unity_ObjectToWorld, v.vertex);
-   float3 worldPos; // The world position of the vertex. You can get it from mul(unity_ObjectToWorld, v.vertex);
+   float3 worldPos; // The world space position of the vertex. You can get it from mul(unity_ObjectToWorld, v.vertex);
+   float3 worldNormal; // The world space normals of the current pixel/vertex. You'll want to ensure your normals are modified by your normal map first.
+   float roughness; // The base smoothness/roughness value for specular.
+   float3 eyeVec; // The view direction of the camera. You'll want to negate it on input.
+   float3 diffuseColor; // The current diffuse/albedo color of the material.
+   float2 mg; // The metallic/gloss or metallic/smoothness values for specular from the metallic/smoothness texture. X = metallic, Y = Smoothness.
+   float2 uv; // The shadow mask UVs
+   float occlusion; // An optional occlusion mask input. If none is available, you can just put 1.0 here.
+
+```
+
+The output will be the final total color from the VRSLGI system in RGB format. You can then add it to your final output color on your shader.
