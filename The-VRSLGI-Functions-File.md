@@ -42,16 +42,10 @@ There are some required properties, variables, and keywords needed to use the VR
         half        _VRSLGlossMapStrength;
         half        _VRSLSmoothnessChannel;
         half        _VRSLMetallicChannel;
-        half        _VRSLInvertMetallicMap;
-        half        _VRSLInvertSmoothnessMap;
 
         Texture2D   _VRSLShadowMask1;
-        Texture2D   _VRSLShadowMask2;
-        Texture2D   _VRSLShadowMask3;
 
         int         _UseVRSLShadowMask1;
-        int         _UseVRSLShadowMask2;
-        int         _UseVRSLShadowMask3;
 
         half        _VRSLSpecularShine;
         half        _VRSLGlossiness;
@@ -64,16 +58,6 @@ There are some required properties, variables, and keywords needed to use the VR
         half        _UseVRSLShadowMask1GStrength;
         half        _UseVRSLShadowMask1BStrength;
         half        _UseVRSLShadowMask1AStrength;
-
-        half        _UseVRSLShadowMask2RStrength;
-        half        _UseVRSLShadowMask2GStrength;
-        half        _UseVRSLShadowMask2BStrength;
-        half        _UseVRSLShadowMask2AStrength;
-
-        half        _UseVRSLShadowMask3RStrength;
-        half        _UseVRSLShadowMask3GStrength;
-        half        _UseVRSLShadowMask3BStrength;
-        half        _UseVRSLShadowMask3AStrength;
 
         half        _VRSLShadowMaskUVSet;
 
