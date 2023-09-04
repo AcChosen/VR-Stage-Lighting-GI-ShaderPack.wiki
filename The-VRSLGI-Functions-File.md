@@ -37,7 +37,6 @@ There are some required properties, variables, and keywords needed to use the VR
         SamplerState    VRSL_BilinearClampSampler, VRSLGI_PointClampSampler;
         int     _Udon_VRSL_GI_LightCount;
 
-            sampler2D   _VRSLMetallicGlossMap;
             half        _VRSLMetallicMapStrength;
             half        _VRSLGlossMapStrength;
             half        _VRSLSmoothnessChannel;
