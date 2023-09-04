@@ -37,29 +37,49 @@ There are some required properties, variables, and keywords needed to use the VR
         SamplerState    VRSL_BilinearClampSampler, VRSLGI_PointClampSampler;
         int     _Udon_VRSL_GI_LightCount;
 
-        sampler2D   _VRSLMetallicGlossMap;
-        half        _VRSLMetallicMapStrength;
-        half        _VRSLGlossMapStrength;
-        half        _VRSLSmoothnessChannel;
-        half        _VRSLMetallicChannel;
+            sampler2D   _VRSLMetallicGlossMap;
+            half        _VRSLMetallicMapStrength;
+            half        _VRSLGlossMapStrength;
+            half        _VRSLSmoothnessChannel;
+            half        _VRSLMetallicChannel;
+            half        _VRSLInvertMetallicMap;
+            half        _VRSLInvertSmoothnessMap;
 
-        Texture2D   _VRSLShadowMask1;
+            Texture2D   _VRSLShadowMask1;
+            Texture2D   _VRSLShadowMask2;
+            Texture2D   _VRSLShadowMask3;
 
-        int         _UseVRSLShadowMask1;
+            int         _UseVRSLShadowMask1;
+            int         _UseVRSLShadowMask2;
+            int         _UseVRSLShadowMask3;
 
-        half        _VRSLSpecularShine;
-        half        _VRSLGlossiness;
-        half        _VRSLSpecularStrength;
-        half        _VRSLGIStrength;
-        half        _VRSLDiffuseMix;
-        half        _VRSLSpecularMultiplier;
+            int         _VRSLGIVertexFalloff;
+            float       _VRSLGIVertexAttenuation;
 
-        half        _UseVRSLShadowMask1RStrength;
-        half        _UseVRSLShadowMask1GStrength;
-        half        _UseVRSLShadowMask1BStrength;
-        half        _UseVRSLShadowMask1AStrength;
 
-        half        _VRSLShadowMaskUVSet;
+            half        _VRSLSpecularShine;
+            half        _VRSLGlossiness;
+            half        _VRSLSpecularStrength;
+            half        _VRSLGIStrength;
+            half        _VRSLDiffuseMix;
+            half        _VRSLSpecularMultiplier;
+
+            half        _UseVRSLShadowMask1RStrength;
+            half        _UseVRSLShadowMask1GStrength;
+            half        _UseVRSLShadowMask1BStrength;
+            half        _UseVRSLShadowMask1AStrength;
+
+            half        _UseVRSLShadowMask2RStrength;
+            half        _UseVRSLShadowMask2GStrength;
+            half        _UseVRSLShadowMask2BStrength;
+            half        _UseVRSLShadowMask2AStrength;
+
+            half        _UseVRSLShadowMask3RStrength;
+            half        _UseVRSLShadowMask3GStrength;
+            half        _UseVRSLShadowMask3BStrength;
+            half        _UseVRSLShadowMask3AStrength;
+
+            half        _VRSLShadowMaskUVSet;
 
 
 ```
@@ -77,3 +97,7 @@ There are some required properties, variables, and keywords needed to use the VR
             #pragma shader_feature_local _ _VRSL_SHADOWMASK_RG _VRSL_SHADOWMASK_RGB _VRSL_SHADOWMASK_RGBA //Chooses which channel to read the shadow mask from.
 
 ```
+
+## The Functions
+
+The functions.
