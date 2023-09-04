@@ -59,4 +59,28 @@ Here is an overview of the settings:
    - `Beckmann` - A slightly cheaper specular model. This model tends to look good on materials that try to look more metallic. It is also more visually pleasing than Blinn Phong. With some tweaking to the settings, you can make this look very similar to GGX. It is recommended to use this on models that are somewhat further away from view.
    - `Blinn Phong` - The cheapest model and arguably the worst-looking one. It is based on attempts at specular highlights from the early days of computer graphics. (Think of the original Toy Story, where everything kind of looks strangely plasticy, even metals.) This is not to say this can't *ever* look visually pleasing, but it will take some work to get it looking good. It is recommended to use this model on objects that are *very* far away or are very small but still need to show some form of reflection from the GI points.
 
+- `Use Separate Metallic Smoothness Map` - By default, the specular functions sample from the metallic/smoothness map found in the base Unity standard shader settings to control metallic and smoothness/roughness. Toggling this on will enable a separate texture slot for a seperate metallic/smoothness map specifically for the VRSL GI specular functions.
+
+- `Smoothness Channel` - Choose which `RGBA` channel to sample smoothness/roughness from on the metallic/smoothness map.
+
+- `Invert Smoothness (To Roughness)` - Invert the chosen smoothness channel to act like a roughness channel, where 0 is 100% smooth, and 1 is 100% rough.
+
+- `Smoothness Map Mix` - This controls how much the metallic/smoothness map actually affects the smoothness value. By default it is 0, meaning it doesn't affect it at all. Turn this to 1 to use the selected smoothness channel from your selected metallic/smoothness map.
+
+- `Metallic Channel` - Choose which `RGBA` channel to sample metallic levels from on the metallic/smoothness map.
+- `Invert Metallics` - Inver the chosen metallics channel, where 0 is 100% metallic, and 1 is 0% metallic.
+- `Metallic Map Mix`- This controls how much the metallic/smoothness map actually affects the metallic value. By default it is 0, meaning it doesn't affect it at all. Turn this to 1 to use the selected metallics channel from your selected metallic/smoothness map.
+
+- `VRSL Specular Base Smoothness` - This slider controls the smoothness of the material for VRSL GI when the `Smoothness Map Mix` is closer to 0.
+- `VRSL Metallic/Specular Mixture` - This slider controls the metallic levels of the material for VRSL GI when the `Metallic Map Mix` is closer to 0.
+
+- `VRSL Specular Multiplier` - This value multiplies with the final specular output, making the specular effect appear brighter. The default is 1.
+- `Specular Shine Power` - This value multiplies the final specular output with itself (x * x), making the specular effect appear more emphasized. It is recommended to turn this value to 1, especially for metallics.
+
+
+# VRSL DMX
+
+![](https://imgur.com/Cokmsnr.png)
+
+
 
