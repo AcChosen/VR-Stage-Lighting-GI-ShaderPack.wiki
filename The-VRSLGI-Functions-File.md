@@ -29,11 +29,13 @@ There are some required properties, variables, and keywords needed to use the VR
 
         #ifdef      _VRSL_GLOBALLIGHTTEXTURE
             Texture2D   _Udon_VRSL_GI_LightTexture;
+        uniform float4  _Udon_VRSL_LightTexture_TexelSize;
         #else
             Texture2D   _VRSL_LightTexture;
+        uniform float4  _VRSL_LightTexture_TexelSize;
         #endif
 
-        uniform float4  _VRSL_LightTexture_TexelSize;
+
         int     _Udon_VRSL_GI_LightCount;
 
             half        _VRSLMetallicMapStrength;
