@@ -3,4 +3,4 @@
 - [The VRSLGI-Functions.cginc file](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSLGI-Functions)
 
 ## DMX
-- [Start Here](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-GI-DMX:-Start-Here)
+- [Start Here](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-DMX:-Start-Here)
