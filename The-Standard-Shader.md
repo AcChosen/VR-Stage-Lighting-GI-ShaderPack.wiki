@@ -82,7 +82,9 @@ Here is an overview of the settings:
 
 ![](https://imgur.com/Cokmsnr.png)
 
-This is a recreation of the standard VRSL DMX panel for fixtures. This panel allows you to turn your material into 1CH, 5CH, or 13CH DMX fixtures, with support for pan and tilt for 13CH fixtures. This will allow you to replace the default VRSL fixture materials (or make your own) and have them able to react with the VRSL GI system as well as AreaLit and LTCGI. When using this, please ensure to toggle on `Enable GPU Instancing` at the bottom. A lot of these parameters would be controlled by the standard `VR STage Lighting_DMX_Static` script through instanced properties. 
+This is a recreation of the standard VRSL DMX panel for fixtures. This panel allows you to turn your material into 1CH, 5CH, or 13CH DMX fixtures, with support for pan and tilt for 13CH fixtures. This will allow you to replace the default VRSL fixture materials (or make your own) and have them able to react with the VRSL GI system as well as AreaLit and LTCGI. When using this, please ensure to toggle on `Enable GPU Instancing` at the bottom. A lot of these parameters would be controlled by the standard `VR STage Lighting_DMX_Static` script through instanced properties.
+
+This panel only becomes available if you have the base version of VRSL imported into your project.
 
 Here's a list of all the properties and what they do:
 
@@ -143,6 +145,7 @@ These properties control the movement (Pan/Tilt) abilities of the fixture. You c
 
 ![](https://imgur.com/RE5hDsb.png)
 
+These contain the standard AreaLit and LTCGI controls. Both features are toggleable through keyword toggles and are for world materials only. They are only available if you have AreaLit or LTCGI imported into your project. Please refer to their respective documentation on how to use their features.
 
 
 
