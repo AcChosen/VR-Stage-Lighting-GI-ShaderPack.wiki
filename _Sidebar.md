@@ -2,5 +2,5 @@
 - [The Standard Shader](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/The-Standard-Shader)
 - [The VRSLGI Functions](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSLGI-Functions)
 
-## DMX
-- [Start Here](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-DMX:-Start-Here)
+## The GI System
+- [Start Here](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI:-Start-Here)
