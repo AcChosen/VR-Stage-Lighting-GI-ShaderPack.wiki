@@ -82,5 +82,64 @@ Here is an overview of the settings:
 
 ![](https://imgur.com/Cokmsnr.png)
 
+This is a recreation of the standard VRSL DMX panel for fixtures. This panel allows you to turn your material into 1CH, 5CH, or 13CH DMX fixtures, with support for pan and tilt for 13CH fixtures. This will allow you to replace the default VRSL fixture materials (or make your own) and have them able to react with the VRSL GI system as well as AreaLit and LTCGI. When using this, please ensure to toggle on `Enable GPU Instancing` at the bottom. A lot of these parameters would be controlled by the standard `VR STage Lighting_DMX_Static` script through instanced properties. 
+
+Here's a list of all the properties and what they do:
+
+## Base DMX Properties 
+
+![](https://imgur.com/g6026BJ.png)
+
+These are the basic DMX properties.
+
+- `DMX Channel (Instanced)` - The raw DMX Channel that this fixture reads from. It is in RAW format, meaning channels > 512 represent other universes.
+
+- `DMX Mappings` - This is the channel mode this light is in. It can be in `13-Channel`, `5-Channel`, or `1-Chanenl` modes.
+
+- `Use Legacy VRSL Textures` - This is a toggle that enables texture slots so you can directly insert the VRSL render textures instead of reading from the global ones. It's not recommended to use this feature except for supporting legacy content.
+
+- `Grid Mode` - Set the grid mode to read from: `Horizontal`, `Vertical`, or `Legacy`. 
+
+- `9-Universe Mode` - Enable this to read from the RGB grid that supports 9 universes instead of the stand black and white grid that supports 3.
+
+## Emission Properties
+
+![](https://imgur.com/pVgbHSk.png)
+
+These properties control the emission value that is generated from the DMX data.
+
+- `DMX Emission Map/Mask` - This is a standard emission mask texture that is applied on `UV0`. This controls where the DMX emission will appear on the model. Without one, the emission will illuminate the entire model.
+
+- `Emission Color (Instanced)` - The base color that will be mixed with the final DMX Emission output. It is recommended to keep this white.
+
+- `Emission Map Blending` - Chooses how to blend the Emission Map Texture. Choose between `Multiply`, `Add`, or `Mix`. It is recommended to keep it on multiply. 
+
+- `Universal Intesnity` - An un-instanced property that controls the intensity of the DMX emission output.
+- `Final Intensity (Instanced)` - An instanced property that controls the intensity of the DMX Emission output.
+- `Global Intensity (Instanced)` - Another instanced property that controls the intensity of the DMX Emission output. There are multiples of these to make multiple origins of control when controlling the max intensity of the fixtures.
+
+- `Fixture Max Intensity` - A multiplier for the final strength of the DMX emission output.
+- `Enable Strobe (Instanced)` - An instanced toggle to enable/disable the strobe channel on a DMX fixture material.
+
+## Movement Properties
+
+![](https://imgur.com/ialudxY.png)
+
+These properties control the movement (Pan/Tilt) abilities of the fixture. You can enable Pan and Tilt separately. by default they are both disabled. This panel only works with fixtures in `13-Channel` mode.
+
+- `Fixture Pivot/Rotation Origin` - This is the rotation origin in space for the tilt property of the fixture. This vector is in local space, meaning (0,0,0) is the origin of the object. The W component does not do anything.
+
+- `Pan` - Enable/Disable the ability for this fixture to pan. (Affects vertices that have green vertex colors.)
+   - `Max/Min Pan Angle(-x,x) (Instanced)` - This controls how many degrees this fixture can rotate on the pan axis.
+   - `Pan Offset (Instanced)` - This controls what angle is 0 for the pan channel.
+   - `Invert Pan (Instanced)` - This makes the pan channel rotate the fixture in the opposite direction.
+
+- `Tilt` - Enable/Disable the ability for this fixture to tilt. (Affects vertices that have blue vertex colors.)
+   - `Max/Min TiltAngle(-x,x) (Instanced)` - This controls how many degrees this fixture can rotate on the tilt axis.
+   - `Tilt Offset (Instanced)` - This controls what angle is 0 for the tilt channel.
+   - `Invert Tilt (Instanced)` - This makes the tilt channel rotate the fixture in the opposite direction.
+
+
+
 
 
