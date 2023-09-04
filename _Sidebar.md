@@ -3,4 +3,4 @@
 - [The VRSLGI Functions](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/The-VRSLGI-Functions-File)
 
 ## The GI System
-- [Start Here](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI:-Start-Here)
+- [Start Here](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-(DMX):-Start-Here)
