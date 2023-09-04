@@ -98,6 +98,17 @@ There are some required properties, variables, and keywords needed to use the VR
 
 ```
 
-## The Functions
+## The Function
 
-The functions.
+There are many functions that are in this file, but the primary you'll want to use in the base pass of your shader is this one
+```hlsl
+    float3 VRSLGI(float3 worldPos, float3 worldNormal, float roughness, float3 eyeVec, float3 diffuseColor, float2 mg, float2 uv, float occlusion)
+```
+
+This function will perform all the calculations for the VRSL GI system, assuming you have provided the correct inputs.
+
+Here's a list of the inputs and a description of each
+```hlsl
+
+   float3 worldPos; // The world position of the vertex. You can get it from mul(unity_ObjectToWorld, v.vertex);
+   float3 worldPos; // The world position of the vertex. You can get it from mul(unity_ObjectToWorld, v.vertex);
