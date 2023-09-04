@@ -34,7 +34,6 @@ There are some required properties, variables, and keywords needed to use the VR
         #endif
 
         uniform float4  _VRSL_LightTexture_TexelSize;
-        SamplerState    VRSL_BilinearClampSampler, VRSLGI_PointClampSampler;
         int     _Udon_VRSL_GI_LightCount;
 
             half        _VRSLMetallicMapStrength;
