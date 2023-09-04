@@ -1,5 +1,5 @@
 # Intro
-The VRSL GI Standard Shader is a modification of the unity standard shader that was created to support 4 separate systems: VRSL GI, VRSL DMX, AreaLit, and LTCGI. They are designed to be used in combination to help with enhancing the real-time lighting in your VR clubs. Each system can be toggled on/off with appropriate keywords so you can use the ones you need as you see fit. The base features are exactly like standard shader, with a base GGX lighting model, lightmap support, detail maps, and emission support.
+The VRSL GI Standard Shader is a modification of the unity standard shader that was created to support 4 separate systems: VRSL GI, VRSL DMX, AreaLit, and LTCGI. They are designed to be used in combination to help with enhancing the real-time lighting in your VR clubs. Each system can be toggled on/off with appropriate keywords so you can use the ones you need as you see fit. The base features are exactly like a standard shader, with a base GGX lighting model, lightmap support, detail maps, and emission support. The new features are below the base features.
 
 ![](https://imgur.com/r9DvVJ7.png)
 
@@ -138,6 +138,12 @@ These properties control the movement (Pan/Tilt) abilities of the fixture. You c
    - `Max/Min TiltAngle(-x,x) (Instanced)` - This controls how many degrees this fixture can rotate on the tilt axis.
    - `Tilt Offset (Instanced)` - This controls what angle is 0 for the tilt channel.
    - `Invert Tilt (Instanced)` - This makes the tilt channel rotate the fixture in the opposite direction.
+
+# AreaLit & LTCGI
+
+![](https://imgur.com/RE5hDsb.png)
+
+
 
 
 
