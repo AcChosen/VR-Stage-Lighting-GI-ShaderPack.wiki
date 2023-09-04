@@ -1,6 +1,6 @@
 ## The Shader Pack
 - [The Standard Shader](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/The-Standard-Shader)
-- [VRSLGI-Functions.cginc](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSLGI-Functions)
+- [The VRSLGI-Functions.cginc file](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSLGI-Functions)
 
 ## DMX
 - [Start Here](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-AudioLink:-Start-Here)
