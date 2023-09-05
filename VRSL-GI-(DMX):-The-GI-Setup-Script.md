@@ -23,9 +23,16 @@ This page will go over the general functions/parameters of the GI Setup Script t
 - `Shadow Mask` - This drop-down allows this GI Point to be affected by a shadow mask. You can choose between `Mask 1`, `Mask2`, `Mask3`, or `Off` which is no mask at all. Those masks correspond with the shadow mask selections VRSL GI enabled shaders like the VRSL GI Standard Shader.
     - `Shadow Mask Channel` - This determines which channel on the selected shadow mask to read from. You can choose between `R`, `G`, `B`, and `A`.
 - `Use Pan?` - Enable or Disable pan capabilities for this GI point (`13CH` & `13CH+ConeWidth` only).
-- `Pan Amount` - A wet/dry slider that controls how much the pan channel affects the position of the GI point. This range is a linear interpolation between its starting position and the new calculated position form the pan channel. 0 is no effect, and 1 is the full efect.
-- `Current Pan Offset` - The Pan Offset parameter read from the `Target DMX Light`.
-- `Current Pan Offset` - The Pan Offset parameter read from the `Target DMX Light`.
+    - `Pan Amount` - A wet/dry slider that controls how much the pan channel affects the position of the GI point. This range is a linear interpolation between its starting position and the new calculated position from the pan channel. 0 is no effect, and 1 is the full effect.
+    - `Current Pan Offset` - The Pan Offset parameter read from the `Target DMX Light`.
+    - `Min/Max Pan Range` - The Pan Range parameter read from the `Target DMX Light`.
+    - `Invert Pan?` - The Pan Invert parameter read from the `Target DMX Light`.
+- `Use Tilt?` - Enable or Disable tilt capabilities for this GI point (`13CH` & `13CH+ConeWidth` only).
+    - `Tilt Amount` - A wet/dry slider that controls how much the tilt channel affects the position of the GI point. This range is a linear interpolation between its starting position and the new calculated position from the tilt channel. 0 is no effect, and 1 is the full effect.
+    - `Current Tilt Offset` - The Tilt Offset parameter read from the `Target DMX Light`.
+    - `Min/Max Tilt Range` - The Tilt Range parameter read from the `Target DMX Light`.
+    - `Invert Tilt?` - The Tilt Invert parameter read from the `Target DMX Light`.
+
 
 
 
