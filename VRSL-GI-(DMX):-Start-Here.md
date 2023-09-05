@@ -68,6 +68,21 @@ After that, we'll need to point the `VRSL_GI_LightTextureWithCount` texture to t
 
 ![](https://imgur.com/wOUwSUH.png)
 
+# Optional: Setting Up Post Processing:
+This scene is kind of bland and what can really make it nice is to add some post-processing. I find that the ACES color grading and a little bit of bloom make the lights really pop. In the VR Stage Lighting Package, you can find some basic post-processing prefabs here:
+
+![](https://imgur.com/z6YYzGy.png)
+
+Add these two prefabs to your scene.
+
+![](https://imgur.com/M5EQ8D7.png)
+
+Then add a Post-Processing script to your `Main Camera` object and set its Layer to the `PostProcessing` Layer. 
+
+![](https://imgur.com/SS6Rba2.png)
+
+You should now have some basic post-processing set up for your scene.
+
 # Setting Up The Fixtures
 
 Finally, we'll need to set up the fixtures. For the sake of speed, we're going to use a premade prefab that has the `VRSL_GI_Setup` script on a 13CH Mover Fixture.
@@ -82,9 +97,35 @@ Go ahead and drag that highlighted prefab in. Once you do that, you should have 
 
 # Hooking Up The Fixture To The GI Manager
 
-The first thing we need to do before start testing is actually hooking the fixture up to the GI Manager. 
+Before we start testing we need to hook the fixture we spawned to the GI Manager. We can do that by hitting this button here on the GI Manager script:
 
+![](https://imgur.com/0zqwVcX.png)
 
+This button, as its name implies, retrieves all the GI lights in the scene and adds them to its array like so:
+
+![](https://imgur.com/iid7clC.png)
+
+It also auto-populates itself into the GI Manager slot on each GI light it finds. 
+
+![](https://imgur.com/dj3h3iS.png)
+
+With both references populated, we are ready to start testing!
+
+# Testing
+
+When you hit play, the scene will be pitch black. This is because the light is turned off! Use your DMX software and Grid node to give the fixture some light, and the GI should start working automatically like so!
+
+![](https://imgur.com/BHBfnT3.png)
+
+This mover prefab has the GI point set up to follow the fixture's pan and tilt functions, so moving the light around should cause the GI point to follow along.
+
+![](https://imgur.com/V7BdZof.png)
+
+## Conclusion
+
+You are more or less ready to go. Add some more fixtures from that prefab folder, patch them, and then hit the `Get All Lights` button on the GI manager to add them to the list. You can keep adding up to 32 lights by default. This limit can be raised, but it will require a restart of your editor. Information on that and more will be available in the other pages!
+
+If you set up a stream panel to send the VRSL data in (like with the USharp Video Player Prefab), you can test out the GI in the world and see your avatar light up!
 
 
 
