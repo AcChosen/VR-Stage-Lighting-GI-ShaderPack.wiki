@@ -1,4 +1,4 @@
-![](https://imgur.com/zDXPTOa.png)
+![](https://imgur.com/rkQ1Wta.png)
 
 # The VRSL GI Function Script
 
