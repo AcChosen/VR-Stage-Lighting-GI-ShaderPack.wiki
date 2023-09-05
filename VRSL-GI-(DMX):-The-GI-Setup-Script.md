@@ -34,7 +34,14 @@ This page will go over the general functions/parameters of the GI Setup Script t
     - `Current Tilt Offset` - The Tilt Offset parameter read from the `Target DMX Light`.
     - `Min/Max Tilt Range` - The Tilt Range parameter read from the `Target DMX Light`.
     - `Invert Tilt?` - The Tilt Invert parameter read from the `Target DMX Light`.
+- `Current Position` - The current base position of the GI point. This is based on the position of the GameObject holding the `Target DMX Light` script.
+- `Current Rotation Forward` - The current base forward direction of the GI point. This is based on the position of the GameObject holding the `Target DMX Light` script.
+- `Current Rotation Up` - The current base up direction of the GI point. This is based on the position of the GameObject holding the `Target DMX Light` script.
+- `Current Offset` - The current positional offset from the current base position. This vector is relative to the base position from the `Target DMX Light Script`. In the scene view, you can actually see where the final position of the GI Point will be based on a white cube gizmo. You can see the white cube gizmo move when you change this offset vector.
 
+-`Update Light` - Force Updates the data and GI Textures to grab the new changes from this script. It is useful to press this during play mode to see your changes update in real-time.
+
+The data at the bottom of the script represents the same information above but in vector format. It is also the same data that is listed in the GI Manager script.
 
 
 
