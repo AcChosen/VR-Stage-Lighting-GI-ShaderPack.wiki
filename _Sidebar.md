@@ -4,7 +4,7 @@
 
 ## The GI System (DMX)
 - [Start Here (DMX)](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-(DMX):-Start-Here)
-- [The GI Manager Script](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-(DMX):-The-GI-Manager)
+- [The GI Manager Script](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-(DMX):-The-GI-Manager-Script)
 - [The GI Setup Script](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-(DMX):-The-GI-Setup-Script)
    - [The GI Setup Script (Light Type: Fixture)](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-(DMX):-The-GI-Setup-Script-Light-Type:-Fixture)
    - [The GI Setup Script (Light Type: Function)](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-(DMX):-The-GI-Setup-Script-Light-Type:-Function)
