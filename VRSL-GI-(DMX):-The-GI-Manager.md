@@ -1,4 +1,4 @@
-![](https://imgur.com/MkJUo8s.png)
+![](https://imgur.com/pp6upGy.png)
 
 # The VRSL GI Manager Script
 
