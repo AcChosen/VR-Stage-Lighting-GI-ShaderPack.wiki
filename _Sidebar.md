@@ -10,3 +10,4 @@
    - [The GI Setup Script (Light Type: Function)](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-(DMX):-The-GI-Setup-Script-Light-Type:-Function)
    - [The GI Setup Script (Light Type: DMX Mixture)](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-(DMX):-The-GI-Setup-Script-Light-Type:-Mixture)
    - [The GI Setup Script (Light Type: Render Texture)](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-(DMX):-The-GI-Setup-Script-Light-Type:-Render-Texture)
+- [The GI Function Script](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-(DMX):-The-GI-Function-Script)
