@@ -1,3 +1,3 @@
 ![](https://imgur.com/PMNgawh.png)
 
-# The Position Updater Script
+# The VRSL GI Position Updater Script
