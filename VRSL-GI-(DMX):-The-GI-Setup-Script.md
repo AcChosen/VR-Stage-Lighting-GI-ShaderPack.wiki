@@ -1,5 +1,7 @@
 ![](https://imgur.com/NO5BXvm.png)
 
+# The VRSL GI Setup Script
+
 The GI Setup Script is how you set up the actual GI Fixtures or "Points" on your VRSL Fixtures. Each Setup script needs to reference a VRSL DMX Light script, but that DMX Light script doesn't actually have to be bound to a DMX mesh/material to use the GI Setup Script. This allows for an interesting combination of different modes called `Light Types` which change how the setup script actually functions and where it's getting its lighting data from.
 
 The purpose of this script is to describe the functionality of a GI point as well as give baseline information such as its intensity, position, and movement capabilities. The GI Manager treats each instance of this script as one "Light", with a default maximum of 32 being usable for one scene (64 hard limit).
