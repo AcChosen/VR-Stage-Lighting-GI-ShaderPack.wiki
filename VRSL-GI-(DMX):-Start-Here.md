@@ -50,9 +50,21 @@ Once you've got the panel imported into your scene, you're going to want to pull
 
 # The Avatar Projector
 
-The avatar projector makes the GI system work on avatars without needing them to use a special shader. for now we'll keep the settings default. you can find it here.
+The avatar projector makes the GI system work on avatars without needing them to use a special shader. For now, we'll keep the settings default. You can find it here.
 
 ![](https://imgur.com/AwP3ZC4.png)
+
+One thing you may notice as that the size of the projector is very small and it might also be positioned incorrectly like so:
+
+![](https://imgur.com/4nnn52P.png)
+
+You'll want to reposition the projector so that it's more in the center of the room like this:
+
+![](https://imgur.com/RrHqnjK.png)
+
+And then scale it up by playing with the `Near Clip Plane`, `Far Clip Plane`, and `Orthographic Size` respectively to get it surround the entire cube so that it can properly affect all avatars in the area.
+
+![](https://imgur.com/yjC6Jv3.png)
 
 # The Inverted Cube Material
 
@@ -126,6 +138,8 @@ This mover prefab has the GI point set up to follow the fixture's pan and tilt f
 You are more or less ready to go. Add some more fixtures from that prefab folder, patch them, and then hit the `Get All Lights` button on the GI manager to add them to the list. You can keep adding up to 32 lights by default. This limit can be raised, but it will require a restart of your editor. Information on that and more will be available in the other pages!
 
 If you set up a stream panel to send the VRSL data in (like with the USharp Video Player Prefab), you can test out the GI in the world and see your avatar light up!
+
+![](https://imgur.com/mSawZ7z.png)
 
 
 
