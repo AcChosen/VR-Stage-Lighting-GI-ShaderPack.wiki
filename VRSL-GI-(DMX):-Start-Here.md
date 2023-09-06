@@ -2,6 +2,8 @@
 
 ### NOTE: This guide assumes you have purchased the VRSL GI system from Gumroad and have verified your license. This guide also assumes you know how VRSL's DMX system works and have set up DMX enabled rigs and worlds in VRChat before. If not, then please look at the [VR Stage Lighting Wiki"s Getting Started With DMX](https://github.com/AcChosen/VR-Stage-Lighting/wiki/VRSL-DMX:-Start-Here) page.
 
+### [Youtube Tutorial](https://youtu.be/6XMzmAwxmx8?si=yAsJom5sjvmuZMZw)
+
 ### Requirements:
 To run VRSL GI DMX you'll need the following packages.
 - VR Stage Lighting
