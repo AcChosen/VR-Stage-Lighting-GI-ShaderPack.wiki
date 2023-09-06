@@ -1,5 +1,7 @@
 ![](https://imgur.com/PMNgawh.png)
 
+### [Youtube Tutorial](https://youtu.be/na6ceLXpDCI?si=NB5eDMzPMhiK4xJc)
+
 # The VRSL GI Position Updater Script
 
 This is another optional script that can directly work with the VRSL GI Function script. Instead of triggering updates manually with your own script by calling the functions directly, this script has an Update loop that calls the functions in the VRSL GI Function script automatically at a determined update rate.
