@@ -1,5 +1,7 @@
 ![](https://imgur.com/rkQ1Wta.png)
 
+### [Youtube Tutorial](https://youtu.be/na6ceLXpDCI?si=NB5eDMzPMhiK4xJc)
+
 # The VRSL GI Function Script
 
 The VRSL GI Function Script is an optional management script that facilitates the functionality of the `Function` Light Type in GI Setup Scripts, as well as provides an appropriate outlet to facilitate selectively updating the positions and rotation of VRSL GI points in real-time. Think of this script as a means to bind `Function` type GI Setup Scripts with mesh/materials that can be animated. 
