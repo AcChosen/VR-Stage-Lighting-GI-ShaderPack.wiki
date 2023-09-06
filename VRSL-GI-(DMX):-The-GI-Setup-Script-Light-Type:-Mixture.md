@@ -1,5 +1,7 @@
 ![](https://imgur.com/wErgVCx.png)
 
+### [Youtube Tutorial](https://youtu.be/6lQiEaNsfqw?si=3-_Zh04PY0g29or5)
+
 # Light Type: DMX Mixture
 
 This is the third `Light Type` for the VRSL GI Setup Script. The DMX Mixture is exactly what it says: It mixes the outputs of multiple DMX fixtures into one GI point. This is useful for combatting the limits of the lights. Instead of wasting 1 GI Point per fixture, you can have up to 7 fixtures share 1 GI point. This can look really good on static fixtures that are clumped together, or nearby movers that are far away or tucked in corners where their perceived light bounces would not leave their general area.
