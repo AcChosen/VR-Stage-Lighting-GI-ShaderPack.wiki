@@ -1,5 +1,7 @@
 ![](https://imgur.com/pp6upGy.png)
 
+### [Youtube Tutorial](https://youtu.be/yQb5ySgckxI?si=oY3bqJhdmdhoHFFC)
+
 # The VRSL GI Manager Script
 
 The VRSL GI Manager Script is the heart of the VRSL GI system. It sends all the necessary GI data to the correct shaders and keeps track of the current status of all GI-enabled fixtures in the scene. It is also where global settings like setting the Max Light Count live as well as simple toggles for the system as a whole. Here is a comprehensive list of all the functions/variables for the GI Manager Script
