@@ -1,5 +1,7 @@
 ![](https://imgur.com/4bFwQ1c.png)
 
+### [Youtube Tutorial](https://youtu.be/RC_Dv52dLIQ?si=V1FKqwhb7DSVEc7T)
+
 # Light Type: Fixture
 
 This is the default `Light Type` and describes the first 4 options in the `Light Type` drop-down menu on the VRSL GI Script. Those first 4 options include:
