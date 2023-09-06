@@ -1,5 +1,7 @@
 ![](https://imgur.com/aIVs5n9.png)
 
+### [Youtube Tutorial](https://youtu.be/6lQiEaNsfqw?si=3-_Zh04PY0g29or5)
+
 # Light Type: Render Texture
 
 This is the fourth and final `Light Type` for the VRSL GI Setup Script. This `Light Type` Allows you to directly sample a pixel from a render texture ( or a regular texture if you prefer). The coordinates for the sampling are set up in the GI Setup Script and are in pixels rather than UV coordinates. (0,0) is the bottom left corner of the texture.
