@@ -1,5 +1,7 @@
 ![](https://imgur.com/NO5BXvm.png)
 
+### [Youtube Tutorial](https://youtu.be/RC_Dv52dLIQ?si=V1FKqwhb7DSVEc7T)
+
 # The VRSL GI Setup Script
 
 The GI Setup Script is how you set up the actual GI Fixtures or "Points" on your VRSL Fixtures. Each Setup script needs to reference a VRSL DMX Light script, but that DMX Light script doesn't actually have to be bound to a DMX mesh/material to use the GI Setup Script. This allows for an interesting combination of different modes called `Light Types` which change how the setup script actually functions and where it's getting its lighting data from.
