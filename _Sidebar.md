@@ -14,3 +14,5 @@
 - [The GI Position Updater Script](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-(DMX):-The-GI-Position-Updater-Script)
 - [Youtube Tutorials](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-(DMX):-Youtube-Tutorials)
 
+## Other
+- [License Key Information](https://github.com/AcChosen/VR-Stage-Lighting-GI-ShaderPack/wiki/VRSL-GI-Licensing)
