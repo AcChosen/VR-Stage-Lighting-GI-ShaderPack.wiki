@@ -27,7 +27,8 @@ License Keys can be freely unregistered from a PC after 2 days have passed since
 They can then be re-registered to a new PC if needed, after which the 2-day cooldown will be reset. 
 
 Unregistration can be done from the application itself, but you may contact 
-AcChosen (on discord @ https://vrsl.dev/ or email at acchosen2@gmail.com) if something goes wrong and you need assistance.
+AcChosen (on discord @ https://vrsl.dev/ or email at acchosen2@gmail.com) if 
+something goes wrong and you need assistance.
 
 All keys are one-time purchases and have no expiration date. You may purchase as many keys as you need.
 ```
