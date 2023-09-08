@@ -8,8 +8,7 @@
 
 ### Requirements:
 To run VRSL GI DMX you'll need the following packages.
-- VR Stage Lighting
-- VR Stage Lighting - GPU Readback Add-On (Not required for all features, but some example scenes make use of them)
+- VR Stage Lighting 2.4.2+
 - VRSL GI ShaderPack
 - VRSL GI (DMX Ver.)
 
