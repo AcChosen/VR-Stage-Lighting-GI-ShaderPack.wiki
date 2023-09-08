@@ -47,8 +47,13 @@ Depending on your license type, you may have 1 or 2 PC seats available. These se
 
 The Un-Registration system allows you to unbind a license from a PC, allowing you to rebind it to a new one. You may unbind your license after the 2-day cooldown has passed. After unbinding your license, the PC that was previously bound will remain bound until it phones home for verification or you restart Unity, whichever happens first. 
 
-To unbind your license, you must provide your license key, the email you put in to receive your license key, and your order number.
+To unbind your license, you must provide your license key, the email you put in to receive your license key, your order number, and choose the type of license you have. 
+
+License type is divided into:
+PL = Personal License
+CL #1 = Commercial License #1
+CL #2 = Commercial License #2
 
 Your order number can be retrieved by going to the email where you received your license key and clicking "Generate Invoice". This will take you to the invoice page. Enter your appropriate information and then click generate. A pdf will appear in your downloads with your invoice. On your invoice will be the order number. Put that number in along with your email and license key to successfully unbind your license.
 
-### If you are experiencing trouble with the licensing system, please contact AcChosen on discord or email them at acchosen2@gmail.com!
+### If you are experiencing trouble with the licensing system, please contact AcChosen on Discord or email them at acchosen2@gmail.com!
