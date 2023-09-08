@@ -1,3 +1,5 @@
+![](https://imgur.com/m4Ug239.png)
+
 Welcome to the official VR Stage Lighting GI Wiki!
 
 This wiki explains both the shaders in this pack as well as how the full GI system works for both AudioLink and DMX.
