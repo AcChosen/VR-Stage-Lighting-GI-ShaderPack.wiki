@@ -12,6 +12,9 @@ There are some required properties, variables, and keywords needed to use the VR
 
 ```hlsl
 
+        [ToggleOff] useVRSLGI("Use VRSL GI", Float) = 1.0
+        [ToggleOff] _UseGlobalVRSLLightTexture("Use Global VRSL Light Texture", Float) = 0.0
+        [ToggleOff] useVRSLGISpecular("Use VRSL GI Specular", Float) = 1.0
         [NoScaleOffset] _VRSL_LightTexture("VRSL GI Light Texture", 2D) = "white" {} //The base GI light texture
         [ToggleUI] _UseVRSLShadowMask1 ("Use VRSL Shadow Mask 1", Int) = 0 // The first shadow mask toggle
         [NoScaleOffset] _VRSLShadowMask1("VRSL GI ShadowMask 1", 2D) = "white" {} // The first shadow mask texture
