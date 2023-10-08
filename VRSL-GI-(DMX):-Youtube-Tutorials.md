@@ -9,3 +9,7 @@
 ## [The "Function & Position Updater" Tutorial](https://youtu.be/na6ceLXpDCI?si=g9zWHokakrdbqF1c)
 
 ## [The "DMX Mixture & Render Texture Light Type" Tutorial](https://youtu.be/6lQiEaNsfqw?si=yTF-MOla-6F5dZW9)
+
+## [The "AudioLink Light Type" Tutorial](https://youtu.be/12BqN0cBwYA?si=Hhjjn2VNcnHPkAZm)
+
+## [The "Poiyomi Module" Tutorial](https://www.youtube.com/watch?v=iHA35iiAPjc)
