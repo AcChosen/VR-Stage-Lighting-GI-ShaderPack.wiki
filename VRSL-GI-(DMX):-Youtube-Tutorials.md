@@ -12,4 +12,6 @@
 
 ## [The "AudioLink Light Type" Tutorial](https://youtu.be/12BqN0cBwYA?si=Hhjjn2VNcnHPkAZm)
 
+## [The "Shadow Mask" Tutorial](https://www.youtube.com/watch?v=GM17Y_Z98tU)
+
 ## [The "Poiyomi Module" Tutorial](https://www.youtube.com/watch?v=iHA35iiAPjc)
