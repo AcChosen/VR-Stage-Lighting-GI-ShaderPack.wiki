@@ -1,4 +1,4 @@
-# Here is a list of all VRSL GI (DMX ver.) Youtube Tutorials.
+# Here is a list of all VRSL GI Youtube Tutorials.
 
 ## [The "Start Here" Tutorial](https://youtu.be/6XMzmAwxmx8?si=b1l4pfv4J6I2JjFA)
 
