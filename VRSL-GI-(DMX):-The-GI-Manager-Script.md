@@ -10,6 +10,10 @@ The VRSL GI Manager Script is the heart of the VRSL GI system. It sends all the 
 
 - `Enable GI` - A global toggle for the GI system. Disabling this will stop updating all the GI information. The GI system will still be rendering though, so be warned.
 
+- `Volume Size` - Sets the size of the volume that the manager covers. Any VRSL GI lights outside of this cube will not be rendered! Make sure to increase this value and place the manager in the center of where you want your lights to render!
+
+![](https://imgur.com/39EnbZd.gif)
+
 - `Light Data Texture` - This is the data texture where the GI information is written to.
 - `Clustering Texture` - This is the data texture where the clustering algorithms are done. Created by z3y!.
 - `Get All GI Lights` - Gets a reference of all VRSL GI Fixtures in a scene and stores it into its array. Hit this button each time you add or remove a fixture.
