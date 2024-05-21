@@ -1,4 +1,4 @@
-![](https://imgur.com/pp6upGy.png)
+![](https://imgur.com/qkG5I2j.png)
 
 ### [Youtube Tutorial](https://youtu.be/yQb5ySgckxI?si=oY3bqJhdmdhoHFFC)
 
@@ -10,14 +10,11 @@ The VRSL GI Manager Script is the heart of the VRSL GI system. It sends all the 
 
 - `Enable GI` - A global toggle for the GI system. Disabling this will stop updating all the GI information. The GI system will still be rendering though, so be warned.
 
-- `Maximum Number Of Lights` - This is a special slider that controls the maximum number of lights for a scene. This maximum is project-wide and requires a restart of the editor every time it changes. This is because the system uses shader arrays, which cannot have their sizes dynamically changed without restarting the entire rendering engine. Changing this will prompt the user to hit a button to apply the changes and automatically restart the editor. There is a hard-capped limit of 64 Lights you can set for a scene/project. The default limit is 32.
-
-- "Current Max" - This is the current maximum number of lights the scene/project is set to. This will update after restarting the editor\.
-
 - `Light Data Texture` - This is the data texture where the GI information is written to.
-- `Light Data Texture Export` - This is the data texture where the data is converted into a readable format for shaders.
+- `Clustering Texture` - This is the data texture where the clustering algorithms are done. Created by z3y!.
 - `Get All GI Lights` - Gets a reference of all VRSL GI Fixtures in a scene and stores it into its array. Hit this button each time you add or remove a fixture.
-- `Force Update GI TExture` - If you made a change to a VRSL GI Fixture and you can't see the changes, hit this button to force the data textures to update!
+- `Force Update GI Texture` - If you made a change to a VRSL GI Fixture and you can't see the changes, hit this button to force the data textures to update!
+- `Enable/Disable Cluster Debugging` - This enables/disables debug mode for all VRSL GI compatible shaders in your scene. It displays a voxel displaying which pixels on a mesh are being affected by a light. The bright the pixel, the more GI lights are affecting that area. Try to make sure not too many lights are affecting the same area if possible for maximum performance!
 - `Global Offset` - Apply a global point offset to all VRSL GI Fixtures in the scene. This option simply applies edits to the offset parameter on each VRSL GI Fixture. It's good for giving you a nice baseline offset to start with.
 - `Global Intensity` - Apply a global intensity value to all VRSL GI Fixtures in the scene. This option simply applies edits to the intensity parameter on each VRSL GI Fixture. It's good for giving you a nice baseline intensity to start with.
 - `Number of GI Lights` - The current number of VRSL GI Fixtures. Updates in play mode.
