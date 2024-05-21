@@ -50,6 +50,10 @@ This is where you can see where your GI-enabled fixtures are and where their inf
 
 ![](https://imgur.com/7RY28Qt.png)
 
+Make sure to place the manager in the middle of where you want the lights to be rendered. From there, you'll need to increase the `Volume Size` attribute so that it covers the area you want the lights to render in. Any pixels outside of this volume will not have VRSL GI working in that area.
+
+![](https://imgur.com/39EnbZd.gif)
+
 Once you've got the panel imported into your scene, you're going to want to pull in the avatar projector.
 
 # The Avatar Projector
